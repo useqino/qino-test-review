@@ -6,7 +6,7 @@ export default initQino({
   cloud: {
     publish: {
       mode: "commit_to_default_branch",
-      reviewBeforePublish: false,
+      reviewBeforePublish: { bypassIfAdmin: true },
     },
   },
 });
